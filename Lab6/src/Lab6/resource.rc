@@ -1,0 +1,37 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDR_MAINMENU MENU
+BEGIN
+    POPUP "Файл"
+    BEGIN
+        MENUITEM "Вихід", ID_FILE_EXIT
+    END
+    POPUP "Робота"
+    BEGIN
+        MENUITEM "Ввести параметри та виконати...", ID_WORK_RUN
+    END
+    POPUP "Довідка"
+    BEGIN
+        MENUITEM "Про програму...", ID_HELP_ABOUT
+    END
+END
+
+IDD_PARAMS_DIALOG DIALOGEX 0, 0, 196, 114
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Параметри вектора (Варіант 3)"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT           "Кількість елементів (n):", -1, 12, 14, 92, 12
+    EDITTEXT        IDC_EDIT_N, 112, 12, 72, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Мінімум (Min):", -1, 12, 36, 92, 12
+    EDITTEXT        IDC_EDIT_MIN, 112, 34, 72, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Максимум (Max):", -1, 12, 58, 92, 12
+    EDITTEXT        IDC_EDIT_MAX, 112, 56, 72, 14, ES_AUTOHSCROLL
+
+    DEFPUSHBUTTON   "Виконати", IDOK, 32, 86, 62, 18
+    PUSHBUTTON      "Відміна", IDCANCEL, 104, 86, 62, 18
+END
