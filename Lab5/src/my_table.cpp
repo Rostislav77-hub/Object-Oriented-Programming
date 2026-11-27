@@ -18,7 +18,7 @@ void MyTable::Open(HINSTANCE hInst, HWND hParent) {
         SetForegroundWindow(hDlg);
         return;
     }
-
+//зв'язування з об'єктом MyTable
     hDlg = CreateDialogParamW(
         hInst,
         MAKEINTRESOURCEW(dialogResId),
@@ -32,7 +32,7 @@ void MyTable::Open(HINSTANCE hInst, HWND hParent) {
         UpdateWindow(hDlg);
     }
 }
-
+//закриття
 void MyTable::Close() {
     if (hDlg && IsWindow(hDlg)) {
         DestroyWindow(hDlg);
@@ -40,7 +40,7 @@ void MyTable::Close() {
     hDlg = nullptr;
     hList = nullptr;
 }
-
+//робота з рядками
 void MyTable::Clear() {
     if (!hList || !IsWindow(hList)) return;
     isUpdating = true;

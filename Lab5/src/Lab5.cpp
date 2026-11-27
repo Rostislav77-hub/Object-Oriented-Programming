@@ -29,7 +29,7 @@ void SyncTableView() {
     }
     g_table.SetSelectedRow(editor.GetSelectedIndex());
 }
-
+//діалоги відкриття та збереження
 void HandleOpenFile(HWND hWnd) {
     wchar_t filePath[MAX_PATH] = L"";
     OPENFILENAMEW ofn = {};
@@ -69,7 +69,7 @@ void HandleSaveFile(HWND hWnd) {
 
 LRESULT CALLBACK MainWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam) {
     MyEditor& editor = MyEditor::getInstance();
-
+//зв’язка
     switch (msg) {
     case WM_CREATE:
         g_hMainWnd = hWnd;
@@ -115,7 +115,7 @@ LRESULT CALLBACK MainWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam) 
     case WM_NOTIFY:
         editor.OnNotify(hWnd, wParam, lParam);
         return 0;
-
+//меню та автозакриття
     case WM_INITMENUPOPUP:
         editor.OnInitMenuPopup(hWnd, wParam, g_table.IsOpen());
         return 0;
@@ -144,7 +144,7 @@ LRESULT CALLBACK MainWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam) 
         case ID_OBJ_ELLIPSE: editor.Start(new EllipseShape(), ID_OBJ_ELLIPSE); return 0;
         case ID_OBJ_LINEOO:  editor.Start(new LineOOShape(),  ID_OBJ_LINEOO);  return 0;
         case ID_OBJ_CUBE:    editor.Start(new CubeShape(),    ID_OBJ_CUBE);    return 0;
-
+//меню та автозакриття
         case ID_VIEW_TABLE:
             if (g_table.IsOpen()) {
                 g_table.Close();
@@ -189,7 +189,7 @@ LRESULT CALLBACK MainWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam) 
 
     return DefWindowProcW(hWnd, msg, wParam, lParam);
 }
-
+//цикл повідомлень
 int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int nCmdShow) {
     g_hInst = hInst;
 

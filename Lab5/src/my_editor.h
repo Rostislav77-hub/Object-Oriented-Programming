@@ -14,7 +14,7 @@ public:
     using ChangeCallback = std::function<void()>;
 
 private:
-    // Singleton Меєрса (непарний варіант 15): приватні конструктор і деструктор, заборона копіювання
+    // Singleton Меєрса 
     MyEditor() = default;
     ~MyEditor() override;
     MyEditor(const MyEditor&) = delete;
@@ -44,7 +44,7 @@ private:
     static void FreeArray();
 
 public:
-    // Точка доступу до єдиного екземпляра (Singleton Меєрса)
+    // Точка доступу до єдиного екземпляра 
     static MyEditor& getInstance() {
         static MyEditor instance;
         return instance;

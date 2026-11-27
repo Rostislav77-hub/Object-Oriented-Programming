@@ -84,7 +84,7 @@ std::wstring Utf8ToWide(const std::string& str) {
 
 Shape* MyEditor::pcshape[MY_SHAPE_ARRAY_SIZE] = { nullptr };
 int MyEditor::shapeCount = 0;
-
+//Деструктор
 MyEditor::~MyEditor() {
     delete currentProto;
     currentProto = nullptr;
@@ -284,7 +284,7 @@ void MyEditor::OnLBup(HWND hWnd) {
         NotifyChanged();
     }
 }
-
+//Виділення, видалення OnPaint
 void MyEditor::OnPaint(HWND hWnd) {
     PAINTSTRUCT ps;
     HDC hdc = BeginPaint(hWnd, &ps);
@@ -309,7 +309,7 @@ void MyEditor::SelectShape(int index, HWND hWnd) {
     selectedIndex = index;
     InvalidateRect(hWnd, nullptr, TRUE);
 }
-
+//видалення
 void MyEditor::DeleteShape(int index, HWND hWnd) {
     if (index < 0 || index >= shapeCount) return;
 
@@ -330,7 +330,7 @@ void MyEditor::ClearAll(HWND hWnd) {
     InvalidateRect(hWnd, nullptr, TRUE);
     NotifyChanged();
 }
-
+//Збереження у файл
 bool MyEditor::SaveToFile(const std::wstring& filePath) const {
     std::ofstream out(std::filesystem::path(filePath), std::ios::binary | std::ios::trunc);
     if (!out.is_open()) return false;
@@ -346,7 +346,7 @@ bool MyEditor::SaveToFile(const std::wstring& filePath) const {
     }
     return true;
 }
-
+//завантаження
 bool MyEditor::LoadFromFile(const std::wstring& filePath, HWND hWnd) {
     std::ifstream in(std::filesystem::path(filePath), std::ios::binary);
     if (!in.is_open()) return false;
