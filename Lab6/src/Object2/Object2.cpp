@@ -39,7 +39,7 @@ bool WriteVectorToClipboard(HWND hWnd, const std::vector<double>& values) {
         Sleep(10);
     }
     if (!opened) return false;
-
+//класична схема WinAPI для Clipboard
     EmptyClipboard();
     SIZE_T bytes = (text.size() + 1) * sizeof(wchar_t);
     HGLOBAL hMem = GlobalAlloc(GMEM_MOVEABLE, bytes);
@@ -86,7 +86,7 @@ void UpdateScrollBar(HWND hWnd) {
     si.nPos   = g_scrollY;
     SetScrollInfo(hWnd, SB_VERT, &si, TRUE);
 }
-
+//вектор із n 
 void GenerateVector(const InputParams& params) {
     g_params = params;
     g_values.clear();
@@ -101,7 +101,7 @@ void GenerateVector(const InputParams& params) {
     }
     g_scrollY = 0;
 }
-
+//цикл Object2
 LRESULT CALLBACK Object2WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam) {
     switch (msg) {
     case WM_COPYDATA: {
@@ -260,7 +260,7 @@ LRESULT CALLBACK Object2WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lPara
     return DefWindowProcW(hWnd, msg, wParam, lParam);
 }
 
-} // namespace
+} // finally 
 
 int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int nCmdShow) {
     WNDCLASSEXW wc = {};

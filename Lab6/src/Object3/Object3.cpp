@@ -103,7 +103,7 @@ void DrawGraph(HDC hdc, int clientW, int clientH) {
         DeleteObject(hFontBold);
         return;
     }
-
+//мінімум і максимум значення
     int n = static_cast<int>(g_values.size());
     auto [minIt, maxIt] = std::minmax_element(g_values.begin(), g_values.end());
     double dataYMin = *minIt;

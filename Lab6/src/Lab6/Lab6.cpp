@@ -237,7 +237,7 @@ LRESULT CALLBACK MainWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam) 
             return 0;
         }
         break;
-
+//оновлення статусу
     case WM_APP_OBJ2_READY: {
         int count = static_cast<int>(wParam);
         UpdateStatus(hWnd, L"Крок 2/3: Object2 записав " + std::to_wstring(count) +
@@ -310,7 +310,7 @@ LRESULT CALLBACK MainWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam) 
     return DefWindowProcW(hWnd, msg, wParam, lParam);
 }
 
-} // namespace
+} 
 
 int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int nCmdShow) {
     g_hInst = hInst;
