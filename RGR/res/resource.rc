@@ -1,0 +1,56 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDR_MAINMENU MENU
+BEGIN
+    POPUP "Файл"
+    BEGIN
+        MENUITEM "Відкрити 3D-модель (.obj)...", ID_FILE_OPEN_OBJ
+        MENUITEM "Зберегти поточну модель (.obj)...", ID_FILE_SAVE_OBJ
+        MENUITEM SEPARATOR
+        MENUITEM "Вихід", ID_FILE_EXIT
+    END
+    POPUP "Фігури"
+    BEGIN
+        MENUITEM "Куб",        ID_SHAPE_CUBE
+        MENUITEM "Піраміда",   ID_SHAPE_PYRAMID
+        MENUITEM "Октаедр",    ID_SHAPE_OCTAHEDRON
+        MENUITEM "Сфера",      ID_SHAPE_SPHERE
+        MENUITEM "Тор",        ID_SHAPE_TORUS
+    END
+    POPUP "Вигляд"
+    BEGIN
+        MENUITEM "Каркас (Wireframe)",          ID_VIEW_WIREFRAME
+        MENUITEM "Заповнені грані (Solid)",     ID_VIEW_SOLID
+        MENUITEM "Грані + ребра (Solid+Wire)",  ID_VIEW_SOLID_WIRE
+        MENUITEM SEPARATOR
+        MENUITEM "Осі координат (X, Y, Z)",     ID_VIEW_AXES
+        MENUITEM "Координатна сітка (XZ)",      ID_VIEW_GRID
+        MENUITEM "Відсікання задніх граней",    ID_VIEW_BACKFACE
+        MENUITEM "Автообертання",               ID_VIEW_AUTOROTATE
+        MENUITEM SEPARATOR
+        MENUITEM "Скинути камеру (R)",          ID_VIEW_RESET_CAMERA
+    END
+    POPUP "Проєкція"
+    BEGIN
+        MENUITEM "Перспективна",  ID_PROJ_PERSPECTIVE
+        MENUITEM "Ортогональна",  ID_PROJ_ORTHOGRAPHIC
+    END
+    POPUP "Колір"
+    BEGIN
+        MENUITEM "Синій",         ID_COLOR_BLUE
+        MENUITEM "Помаранчевий",  ID_COLOR_ORANGE
+        MENUITEM "Смарагдовий",   ID_COLOR_GREEN
+        MENUITEM "Сталевий",      ID_COLOR_STEEL
+    END
+    POPUP "Тести"
+    BEGIN
+        MENUITEM "Запустити автотести 3D-рушія", ID_TESTS_RUN
+    END
+    POPUP "Довідка"
+    BEGIN
+        MENUITEM "Керування...",   ID_HELP_CONTROLS
+        MENUITEM "Про програму...", ID_HELP_ABOUT
+    END
+END
