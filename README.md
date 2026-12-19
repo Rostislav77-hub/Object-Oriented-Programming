@@ -1,6 +1,6 @@
 # Object-Oriented-Programming
 
-Laboratory works, module control work (MKW), and course project (RGR) for the **Object-Oriented Programming** course (KPI, FIOT, Variant 15).
+Laboratory works, module control work (MCW), and course project (RGR) for the **Object-Oriented Programming** course (KPI, FIOT, Variant 15).
 All assignments are implemented in **C++17** using the native **Win32 API** (GDI, Common Controls, IPC), progressing from modular dialog applications to an extensible vector graphics editor, a multi-process IPC system, and a software 3D graphics viewer.
 
 ## Overview
@@ -25,7 +25,7 @@ Each assignment is structured as a standalone **MinGW-w64 / GNU Make** project c
 | 4 | Editor Architecture Refactoring | Unified `MyEditor`, multiple inheritance (`CubeShape`, `LineOOShape`), 6-tool UI, [report](./Lab4/Lab4_IM-55_Матвіїв.Р.С.pdf) | [`Lab4/`](./Lab4/) | 6/6 |
 | 5 | Multi-Window UI & Persistence | Meyers' Singleton `MyEditor`, modeless `MyTable`, callbacks, selection/deletion & `objects.txt` I/O, [report](./Lab5/Lab5_IM-55_Матвіїв.Р.С.pdf) | [`Lab5/`](./Lab5/) | 9/9 |
 | 6 | Multi-Process IPC System | 3 processes (`Lab6`, `Object2`, `Object3`), `WM_COPYDATA`, Clipboard, `std::mt19937`, `y = f(x)` plot, [report](./Lab6/Lab6_IM-55_Матвіїв.Р.С.pdf) | [`Lab6/`](./Lab6/) | 6/6 |
-| MKW | Module Control Work | Multiple/virtual inheritance (`q1.cpp`), `std::map` (`q2.cpp`), Adapter pattern (`q3.cpp`), [report](./MKW/MKR_OOP_Var15_Matviiv_IM-55.pdf) | [`MKW/`](./MKW/) | 6/6 |
+| MCW | Module Control Work | Multiple/virtual inheritance (`q1.cpp`), `std::map` (`q2.cpp`), Adapter pattern (`q3.cpp`), [report](./MCW/MKR_OOP_Var15_Matviiv_IM-55.pdf) | [`MCW/`](./MCW/) | 6/6 |
 | RGR | 3D Graphics Viewer | 5-layer C++17 / Win32 GDI 3D engine, 5 procedural meshes, Wavefront `.obj` I/O, orbital camera, 6 unit tests, [report](./RGR/OOP_RGR_Var15_IM-55_Матвіїв.Р.С.pdf) | [`RGR/`](./RGR/) | 18/18 |
 
 ## Repository Structure
@@ -33,8 +33,6 @@ Each assignment is structured as a standalone **MinGW-w64 / GNU Make** project c
 ```text
 .
 ├── Lab1/
-│   ├── res/
-│   │   └── resource.rc
 │   ├── src/
 │   │   ├── Lab1.cpp
 │   │   ├── module1.cpp
@@ -114,13 +112,13 @@ Each assignment is structured as a standalone **MinGW-w64 / GNU Make** project c
 │   │       └── Object3.cpp
 │   ├── Lab6_IM-55_Матвіїв.Р.С.pdf
 │   └── Makefile
-├── MKW/
+├── MCW/
 │   ├── Makefile
 │   ├── MKR_OOP_Var15_Matviiv_IM-55.pdf
+│   ├── README.md
 │   ├── q1.cpp
 │   ├── q2.cpp
-│   ├── q3.cpp
-│   └── README.md
+│   └── q3.cpp
 ├── RGR/
 │   ├── res/
 │   │   └── resource.rc
@@ -142,8 +140,7 @@ Each assignment is structured as a standalone **MinGW-w64 / GNU Make** project c
 │   │   ├── scene.cpp
 │   │   └── scene.h
 │   ├── Makefile
-│   ├── OOP_RGR_Var15_IM-55_Матвіїв.Р.С.pdf
-│   └── README.md
+│   └── OOP_RGR_Var15_IM-55_Матвіїв.Р.С.pdf
 ├── .gitignore
 └── README.md
 ```
@@ -157,6 +154,6 @@ Each assignment is structured as a standalone **MinGW-w64 / GNU Make** project c
 ## Course Summary
 
 * **Laboratory Works (1–6):** 39/39 (including bonus tasks in Lab 5)
-* **Module Control Work (MKW):** 6/6 — 3 standalone C++17 tasks covering virtual inheritance, `std::map`, and the Adapter pattern
+* **Module Control Work (MCW):** 6/6 — 3 standalone C++17 tasks covering virtual inheritance, `std::map`, and the Adapter pattern
 * **Calculation-Graphic Work (RGR):** 18/18 — standalone software 3D graphics viewer (`RGR3D.exe`) with 6/6 passing engine self-tests
 * **Final Result:** 98/100 (course completed)
